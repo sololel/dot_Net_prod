@@ -1,0 +1,14 @@
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\bin\Debug\net9.0\sololel.TaskPlanner.exe
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\bin\Debug\net9.0\sololel.TaskPlanner.deps.json
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\bin\Debug\net9.0\sololel.TaskPlanner.runtimeconfig.json
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\bin\Debug\net9.0\sololel.TaskPlanner.dll
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\bin\Debug\net9.0\sololel.TaskPlanner.pdb
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\sololel.TaskPlanner.GeneratedMSBuildEditorConfig.editorconfig
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\sololel.TaskPlanner.AssemblyInfoInputs.cache
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\sololel.TaskPlanner.AssemblyInfo.cs
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\sololel.TaskPlanner.csproj.CoreCompileInputs.cache
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\sololel.TaskPlanner.dll
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\refint\sololel.TaskPlanner.dll
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\sololel.TaskPlanner.pdb
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\sololel.TaskPlanner.genruntimeconfig.cache
+D:\.Net project\sololel.TaskPlanner\sololel.TaskPlanner\obj\Debug\net9.0\ref\sololel.TaskPlanner.dll
